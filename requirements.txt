@@ -1,0 +1,6 @@
+customtkinter
+psycopg2-binary
+matplotlib
+tkcalendar
+reportlab
+pillow
